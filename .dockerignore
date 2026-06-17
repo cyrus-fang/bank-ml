@@ -1,0 +1,10 @@
+__pycache__
+*.pyc
+.git
+notebooks
+data
+models/plots
+models/bert_complaint_classifier
+models/*.pkl
+*.ipynb
+.env

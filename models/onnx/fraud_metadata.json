@@ -1,0 +1,18 @@
+{
+  "model_type": "random_forest",
+  "n_features": 22,
+  "threshold": 0.5,
+  "positive_class": 1,
+  "input_columns": [
+    "transaction_id",
+    "customer_id",
+    "amount",
+    "transaction_type",
+    "merchant_category",
+    "time_of_day",
+    "day_of_week",
+    "distance_from_home_km",
+    "is_foreign_transaction"
+  ],
+  "version": "1.0.0"
+}

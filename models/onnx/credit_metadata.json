@@ -1,0 +1,23 @@
+{
+  "model_type": "lightgbm",
+  "n_features": 36,
+  "threshold": 0.21106855953441273,
+  "positive_class": 1,
+  "input_columns": [
+    "customer_id",
+    "age",
+    "income",
+    "employment_years",
+    "credit_history_months",
+    "num_existing_loans",
+    "loan_amount",
+    "loan_purpose",
+    "education_level",
+    "marital_status",
+    "housing_type",
+    "debt_to_income_ratio",
+    "num_late_payments",
+    "num_credit_inquiries"
+  ],
+  "version": "1.0.0"
+}
