@@ -44,7 +44,7 @@
 ### 1. 克隆并安装依赖
 
 ```bash
-git clone https://github.com/<你的用户名>/bank-ml.git
+git clone https://github.com/cyrus-fang/bank-ml.git
 cd bank-ml
 
 python -m venv .venv
